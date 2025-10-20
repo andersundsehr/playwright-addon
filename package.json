@@ -28,7 +28,7 @@
     }
   },
   "dependencies": {
-    "@playwright/test": "^1.54.1",
+    "@playwright/test": "^1.56.1",
     "axe-html-reporter": "^2.2.11",
     "axe-result-pretty-print": "^1.0.2",
     "@axe-core/playwright": "^4.10.2"
